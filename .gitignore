@@ -1,0 +1,21 @@
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+nbproject/
+.project
+.classpath
+.settings/
+
+# Gradle
+.gradle/
+build/
+gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# User-specific
+run/
+runs/
+logs/

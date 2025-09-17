@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="elytraplus"
+version="${file.jarVersion}"
+displayName="ElytraPlus"
+description='''
+ElytraPlus - Enhanced Elytra flight mechanics for Minecraft 1.20.1
+'''
+authors="hmdnnrmn"
+credits="Inspired by various anarchy client implementations"
+
+[[dependencies.elytraplus]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.elytraplus]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="CLIENT"
